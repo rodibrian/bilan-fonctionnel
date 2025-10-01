@@ -1,0 +1,56 @@
+==============================================
+Application Qt : Tableau de Synthèse Bilan
+==============================================
+
+Description :
+-------------
+Cette application, développée avec Qt Creator (C++), permet de saisir un bilan
+simplifié (Actifs / Passifs) et de générer automatiquement un tableau de
+synthèse. Elle vérifie la cohérence des totaux et fournit une fenêtre de
+synthèse interprétée.
+
+Fonctionnalités principales :
+-----------------------------
+- Saisie des données du bilan dans un tableau (QTableWidget).
+- Calcul automatique des totaux Actifs / Passifs.
+- Vérification de l’égalité Actif = Passif :
+   • Rouge si incohérence
+   • Vert si équilibré
+- Bouton "Interpréter" : ouvre une fenêtre de synthèse (SyntheseTojo).
+- Bouton "Quitter" : fermer l’application.
+- Bouton "À propos" : affiche les informations du projet.
+
+Modules inclus :
+----------------
+- MainTojo : fenêtre principale (saisie du bilan).
+- SyntheseTojo : fenêtre d’analyse et d’interprétation.
+- QTableWidget : table pour la saisie et l’affichage des totaux.
+- QMessageBox : affichage des messages d’erreur et d’information.
+
+Comment utiliser :
+------------------
+1. Lancer le projet avec Qt Creator :
+   - Ouvrir `maintojo.pro`.
+   - Compiler et exécuter.
+2. Entrer les valeurs dans les colonnes Actifs et Passifs :
+   - Ligne 1 : Actifs immobilisés / Financements permanents
+   - Ligne 2 : Actifs circulants HT / Passifs circulants HT
+   - Ligne 3 : Trésorerie actifs / Trésorerie passifs
+   - Ligne 4 : Totaux (calculés automatiquement)
+3. Vérifier la couleur des totaux :
+   - Rouge = incohérence
+   - Vert = bilan équilibré
+4. Cliquer sur "Interpréter" pour afficher la synthèse.
+5. Utiliser "À propos" pour voir les informations de l’auteur.
+
+Remarques :
+-----------
+- Les champs se recalculent automatiquement après chaque saisie.
+- Assurez-vous que toutes les cellules sont renseignées en chiffres.
+- En cas d’incohérence, corrigez les valeurs saisies avant d’interpréter.
+
+Auteur :
+--------
+Projet académique – Fetra (L3 MIA)
+Auteur : Rodi Brian
+Date: Mars 2021
